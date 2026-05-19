@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+greenlet==3.1.1
+psycopg2-binary
+python-jose
+passlib[bcrypt]
+bcrypt<4
+python-dotenv
+openai
+google-genai
+pydantic
+pydantic-settings
+email-validator

@@ -1,0 +1,5 @@
+INFO:     127.0.0.1:55057 - "POST /chat/17/finalize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54488 - "POST /auth/signup HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54488 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54488 - "POST /chat/create HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54488 - "POST /chat/18/message HTTP/1.1" 200 OK

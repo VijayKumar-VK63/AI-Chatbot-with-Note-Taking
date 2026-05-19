@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+.Python
+.env
+.venv/
+venv/
+ENV/
+.envrc
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+.pnpm-debug.log*
+.npmrc
+.yarnrc
+.yarn/
+
+# Vite/Build
+.vite/
+dist/
+build/
+
+# IDE/OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
